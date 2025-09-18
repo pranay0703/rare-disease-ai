@@ -1,0 +1,52 @@
+# Core dependencies
+python-dotenv==1.0.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# Data processing and analysis
+pandas==2.1.4
+numpy==1.24.3
+scikit-learn==1.3.2
+scipy==1.11.4
+
+# NLP and text processing
+spacy==3.7.2
+transformers==4.36.2
+torch==2.1.2
+sentence-transformers==2.2.2
+nltk==3.8.1
+
+# Graph database
+neo4j==5.15.0
+py2neo==2021.2.4
+
+# Vector database
+pinecone-client==2.2.4
+weaviate-client==3.25.3
+
+# SQL database
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.23
+
+# LLM and RAG
+langchain==0.1.0
+langchain-community==0.0.10
+langchain-experimental==0.0.47
+huggingface-hub==0.19.4
+accelerate==0.25.0
+
+# Web framework
+streamlit==1.29.0
+streamlit-option-menu==0.3.6
+plotly==5.17.0
+networkx==3.2.1
+
+# Medical NLP
+medcat==1.8.9
+scispacy==0.5.3
+
+# Utilities
+tqdm==4.66.1
+requests==2.31.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
